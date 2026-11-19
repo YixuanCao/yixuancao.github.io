@@ -6,22 +6,25 @@ author_profile: true
 ---
 
 ## Ph.D. Students
-- Chaoxu PANG (庞朝旭)
 - Qiang DING (丁强)
 - Yu TANG (唐郁)
 - Yifan LIU (刘逸凡)
 - Tianyu ZHOU (周天雨)
 - Qi WANG (王棋)
+- Yi WANG (王毅)
 
 ## Master Students
-- Jiachen CHEN (陈嘉晨)
-- Lvzhou LUO (罗旅洲)
-- Haodong WANG (王昊东)
 - Hongshuo CHEN (陈宏硕)
 - Chunhao YANG (杨春昊)
 - Yongxin HE (何永鑫)
+- Zelin GAO (高则霖)
+- Tao LIU (刘涛)
 
 ## Alumni & Alumnae
+- Chaoxu PANG (庞朝旭) - MeiTuan
+- Haodong WANG (王昊东) - DingTalk
+- Jiachen CHEN (陈嘉晨) - Tencent
+- Lvzhou LUO (罗旅洲) - MeiTuan
 - Rongyu CAO (曹荣禹) - Alibaba
 - Dian CHEN (陈点) - Alibaba
 - Qingping YANG (杨清平) - Alibaba
