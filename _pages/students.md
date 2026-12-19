@@ -15,13 +15,14 @@ author_profile: true
 - Zifeng YU (于子峰)
 
 ## Master Students
-- Hongshuo CHEN (陈宏硕)
 - Chunhao YANG (杨春昊)
 - Yongxin HE (何永鑫)
 - Zelin GAO (高则霖)
 - Tao LIU (刘涛)
 - Chenkai DING (丁宸开)
 - Yushen YAN (闫宇深)
+- Qidong HU (胡琦东)
+- Zhibin TAN (谭志斌)
 
 ## Alumni & Alumnae
 - Chaoxu PANG (庞朝旭) - MeiTuan
