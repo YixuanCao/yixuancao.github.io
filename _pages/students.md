@@ -27,6 +27,7 @@ author_profile: true
 ## Alumni & Alumnae
 - Chaoxu PANG (庞朝旭) - MeiTuan
 - Haodong WANG (王昊东) - DingTalk
+- Hongshuo CHEN (陈宏硕)
 - Jiachen CHEN (陈嘉晨) - Tencent
 - Lvzhou LUO (罗旅洲) - MeiTuan
 - Rongyu CAO (曹荣禹) - Alibaba
@@ -37,6 +38,7 @@ author_profile: true
 - Feng HONG (洪峰) - MeiTuan
 - Zhengqi XU (徐政奇) - ByteDance
 - Zhenrong CHEN (陈峥嵘) - Xiaohongshu
+- Jing KONG (孔静)
 - Chengxuan XIA (夏承轩) - UCSC
 - Xuyu FU (付旭宇) - Paoding
 - Juyao LIU (刘居要) - ByteDance
