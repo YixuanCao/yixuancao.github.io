@@ -12,6 +12,7 @@ author_profile: true
 - Tianyu ZHOU (周天雨)
 - Qi WANG (王棋)
 - Yi WANG (王毅)
+- Zifeng YU (于子峰)
 
 ## Master Students
 - Hongshuo CHEN (陈宏硕)
@@ -19,6 +20,8 @@ author_profile: true
 - Yongxin HE (何永鑫)
 - Zelin GAO (高则霖)
 - Tao LIU (刘涛)
+- Chenkai DING (丁宸开)
+- Yushen YAN (闫宇深)
 
 ## Alumni & Alumnae
 - Chaoxu PANG (庞朝旭) - MeiTuan
